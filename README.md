@@ -79,7 +79,7 @@ core_domains:
 
 education:
   - Bachelor of Science in Computer Science
-  - MBA in Artificial Intelligence (Expected 2027)
+  - MBA in Artificial Intelligence 
 
 current_focus:
   - Enterprise AI Applications
