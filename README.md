@@ -17,7 +17,7 @@
 
 **Building scalable enterprise software. Exploring intelligent systems. Leading engineering delivery.**
 
-📍 Kerala, India ·
+📍 Kerala, India
 
 <p>
   <a href="https://www.linkedin.com/in/mohammed-riyas/">
