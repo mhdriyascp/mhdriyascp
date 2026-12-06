@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,50:0d1117,100:00ff9c&text=riyas%40lab%3A~%24&fontColor=00ff9c&fontSize=60&fontAlignY=40&desc=AI%20%C2%B7%20ML%20%C2%B7%20Deep%20Learning%20%C2%B7%20LLM%20Systems&descAlignY=62&descSize=20&animation=twinkling" alt="banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,50:0d1117,100:00ff9c&text=riyas%40lab%3A~%24&fontColor=00ff9c&fontSize=60&fontAlignY=40&desc=AI%20%C2%B7%20ML%20%C2%B7%20Deep%20Learning%20%C2%B7%20LLM%20Systems&descAlignY=62&descSize=20&animation=twinkling" alt="riyas@lab banner: AI, ML, Deep Learning, LLM Systems" />
 
 <a href="https://github.com/mhdriyascp">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=00FF9C&background=0D111700&center=true&vCenter=true&width=900&lines=%3E+loading+transformer.weights...;%3E+attention+is+all+you+need+%28and+good+evals%29;%3E+fine-tune.+evaluate.+break.+repeat.;%3E+12%2B+yrs+production+engineering+%2B+LLM+research+curiosity;%3E+status%3A+open_to_work+%3D+True" alt="typing" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=00FF9C&background=0D111700&center=true&vCenter=true&width=900&lines=%3E+loading+transformer.weights...;%3E+attention+is+all+you+need+%28and+good+evals%29;%3E+fine-tune.+evaluate.+break.+repeat.;%3E+12%2B+yrs+production+engineering+%2B+LLM+research+curiosity;%3E+status%3A+open_to_work+%3D+True" alt="Typing animation: 12+ years production engineering, LLM research curiosity, open to work" />
 </a>
 
 <br/>
@@ -15,7 +15,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mhdriyascp&label=Profile%20views&color=00ff9c&style=flat-square" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/mhdriyascp?style=flat-square&logo=github&label=Followers" alt="Followers" />
 
 </div>
@@ -90,37 +89,35 @@ That experience shapes how I build AI: **evaluate it, trace it, gate it in CI, a
 The core operation behind every LLM I work with:
 
 $$
-\text{Attention}(Q,K,V)=\text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V
+\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\left(\frac{QK^{T}}{\sqrt{d_k}}\right)V
 $$
 
 Retrieval ranks by similarity in embedding space:
 
 $$
-\text{sim}(\mathbf{q},\mathbf{d})=\frac{\mathbf{q}\cdot\mathbf{d}}{\lVert\mathbf{q}\rVert\,\lVert\mathbf{d}\rVert}
+\mathrm{sim}(q,d) = \frac{q \cdot d}{\|q\| \, \|d\|}
 $$
 
 ---
 
 ## 🧪 Lab notebook: projects
 
-<!-- REPLACE REPO_NAME_1 / REPO_NAME_2 with your real repository names -->
+<!-- REPLACE: put your real repo names in the two links below (no images, so nothing can break) -->
 
-<div align="center">
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| [**Stateful chatbot**](https://github.com/mhdriyascp?tab=repositories) | Conversation memory and state management across turns | Python · LLM APIs |
+| [**LangGraph content-moderation workflow**](https://github.com/mhdriyascp?tab=repositories) | Conditional routing · parallel LLM evaluations · structured outputs · human-in-the-loop review | LangGraph · Python |
 
-<a href="https://github.com/mhdriyascp/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mhdriyascp&repo=REPO_NAME_1&theme=radical&hide_border=true" alt="Project 1" /></a>
-<a href="https://github.com/mhdriyascp/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mhdriyascp&repo=REPO_NAME_2&theme=radical&hide_border=true" alt="Project 2" /></a>
-
-</div>
+**Experiments and questions I'm working through**
 
 | # | Experiment | Hypothesis / goal | Techniques |
 |---|---|---|---|
-| 01 | **Stateful chatbot** | Can conversation state be managed cleanly across turns? | memory, state graph, checkpointing |
-| 02 | **Content-moderation graph** | Can parallel LLM judges plus a human gate beat a single-model verdict? | LangGraph · conditional routing · parallel evals · structured outputs · human-in-the-loop |
-| 03 | **RAG knowledge assistant** | How much does retrieval strategy change grounded-answer quality? | LlamaIndex · embeddings · FAISS · ChromaDB |
-| 04 | **Model bake-off** | How do hosted and local models compare on the same task? | OpenAI · Claude · Gemini · Qwen · Falcon · Groq · Ollama |
-| 05 | **Prompt regression suite** | Can prompt changes be tested like code? | LangSmith · CI/CD · eval datasets |
+| 01 | **RAG knowledge assistant** | How much does retrieval strategy change grounded-answer quality? | LlamaIndex · embeddings · FAISS · ChromaDB |
+| 02 | **Model bake-off** | How do hosted and local models compare on the same task? | OpenAI · Claude · Gemini · Qwen · Falcon · Groq · Ollama |
+| 03 | **Prompt regression suite** | Can prompt changes be tested like code? | LangSmith · CI/CD · eval datasets |
 
-<sub>Add measured results (accuracy, latency, cost) to each row as you collect them. Numbers beat adjectives.</sub>
+<sub>Add measured results (accuracy, latency, cost) as you collect them. Numbers beat adjectives.</sub>
 
 ---
 
@@ -159,134 +156,134 @@ flowchart TB
 <tr>
 <td><b>💻 Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </td>
 </tr>
 
 <tr>
 <td><b>🧠 ML / Deep learning</b></td>
 <td>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Fine--tuning-experiments-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Fine--tuning-experiments-555555?style=flat-square" alt="Fine-tuning experiments" />
 </td>
 </tr>
 
 <tr>
 <td><b>🕸️ LLM orchestration & agents</b></td>
 <td>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" />
-<img src="https://img.shields.io/badge/Tool%20calling-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI" />
+<img src="https://img.shields.io/badge/Tool%20calling-555555?style=flat-square" alt="Tool calling" />
 </td>
 </tr>
 
 <tr>
 <td><b>🔎 RAG & vector search</b></td>
 <td>
-<img src="https://img.shields.io/badge/LlamaIndex-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
+<img src="https://img.shields.io/badge/LlamaIndex-8B5CF6?style=flat-square" alt="LlamaIndex" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Embeddings-555555?style=flat-square" />
-<img src="https://img.shields.io/badge/Semantic%20search-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Embeddings-555555?style=flat-square" alt="Embeddings" />
+<img src="https://img.shields.io/badge/Semantic%20search-555555?style=flat-square" alt="Semantic search" />
 </td>
 </tr>
 
 <tr>
 <td><b>🤖 Models & inference</b></td>
 <td>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="Amazon Bedrock" />
+<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square" alt="Ollama" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Qwen-615CED?style=flat-square" />
-<img src="https://img.shields.io/badge/Falcon-0B6E99?style=flat-square" />
+<img src="https://img.shields.io/badge/Qwen-615CED?style=flat-square" alt="Qwen" />
+<img src="https://img.shields.io/badge/Falcon-0B6E99?style=flat-square" alt="Falcon" />
 </td>
 </tr>
 
 <tr>
 <td><b>📏 LLMOps & evaluation</b></td>
 <td>
-<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" alt="LangSmith" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Prompt%20regression-555555?style=flat-square" />
-<img src="https://img.shields.io/badge/LLM--as--judge-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Prompt%20regression-555555?style=flat-square" alt="Prompt regression" />
+<img src="https://img.shields.io/badge/LLM--as--judge-555555?style=flat-square" alt="LLM as judge" />
 </td>
 </tr>
 
 <tr>
 <td><b>⚙️ Backend & APIs</b></td>
 <td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Yii2-0095D5?style=flat-square" />
-<img src="https://img.shields.io/badge/REST-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/Yii2-0095D5?style=flat-square" alt="Yii2" />
+<img src="https://img.shields.io/badge/REST-555555?style=flat-square" alt="REST" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </td>
 </tr>
 
 <tr>
 <td><b>🎨 Frontend</b></td>
 <td>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML and CSS" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
 </td>
 </tr>
 
 <tr>
 <td><b>🗄️ Databases</b></td>
 <td>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
 </td>
 </tr>
 
 <tr>
 <td><b>☁️ Cloud & DevOps</b></td>
 <td>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </td>
 <td>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </td>
 </tr>
 </table>
@@ -328,21 +325,6 @@ class Researcher:
 
 ---
 
-## 📊 Telemetry
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mhdriyascp&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhdriyascp&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=mhdriyascp&theme=radical&hide_border=true" alt="Contribution streak" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mhdriyascp&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff" alt="Contribution graph" />
-
-</div>
-
----
-
 ## 📡 Let's connect
 
 I'm open to **Engineering Manager**, **AI Engineering Manager** and **Solutions Architect** roles (remote or relocation), and to conversations with teams building AI products that need to work in production.
@@ -351,6 +333,7 @@ I'm open to **Engineering Manager**, **AI Engineering Manager** and **Solutions 
 
 <a href="https://www.linkedin.com/in/mohammed-riyas/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mhdriyascp@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-00ff9c?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+<a href="https://github.com/mhdriyascp?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 
 <br/><br/>
 
