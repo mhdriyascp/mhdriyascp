@@ -1,108 +1,112 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,65:12382F,100:066B50&text=Mohammed%20Riyas&fontColor=8AFFC7&fontSize=54&fontAlignY=38&desc=Engineering%20Lead%20%7C%20Solutions%20Architect%20%7C%20Agentic%20AI%20Builder&descSize=17&descAlignY=58" alt="Mohammed Riyas: Engineering Lead, Solutions Architect, Agentic AI Builder" />
 
-  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=950&color=8AFFC7&background=0D1117&center=true&vCenter=true&width=760&height=45&lines=%3E+leading+engineering+teams+for+11%2B+years;%3E+routing+tools+with+LangGraph+%2B+MCP;%3E+grounding+answers+with+document+RAG;%3E+tracing+LLM+workflows+with+LangSmith;%3E+learning+ML+%2F+DL+from+first+principles" alt="Terminal animation: engineering leadership, LangGraph, MCP, RAG, LangSmith, ML and DL" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020B08,50:0B3D2E,100:066B50&text=riyas%40lab&fontColor=8AFFC7&fontSize=64&fontAlignY=42&desc=Agentic%20AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Deep%20Learning%20%C2%B7%20Research&descSize=17&descAlignY=64&animation=fadeIn" alt="riyas@lab: Agentic AI, Machine Learning, Deep Learning, Research" />
 
-  <p>
-    <a href="https://www.linkedin.com/in/mohammed-riyas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-    <a href="https://github.com/mhdriyascp?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20projects-263445?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub projects" /></a>
-    <img src="https://img.shields.io/badge/Location-Kerala%2C%20India-066B50?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kerala, India" />
-  </p>
+<img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=8AFFC7&background=0D1117&center=true&vCenter=true&width=800&height=50&lines=%24+python+-m+riyas.boot+--mode%3Dcurious;%3E+loading+transformer.weights...+%5B+OK+%5D;%3E+attention+is+all+you+need...+to+debug;%3E+routing+tools+with+LangGraph+%2B+MCP;%3E+grounding+answers+with+document+RAG;%3E+tracing+every+LLM+run+with+LangSmith;%3E+11%2B+years+of+shipping+software+%5B+OK+%5D" alt="Terminal boot sequence animation" />
 
-  <img src="https://komarev.com/ghpvc/?username=mhdriyascp&label=Profile%20views&color=066B50&style=flat-square" alt="Profile views" />
+### Mohammed Riyas &nbsp;·&nbsp; Engineering Lead &amp; Solutions Architect
+
+<p>
+  <a href="https://www.linkedin.com/in/mohammed-riyas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/mhdriyascp?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20lab-0D1117?style=for-the-badge&logo=github&logoColor=8AFFC7" alt="GitHub repositories" /></a>
+  <img src="https://img.shields.io/badge/Kerala%2C%20India-066B50?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kerala, India" />
+</p>
+
+<img src="https://img.shields.io/badge/LLM%20Agents-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="LLM Agents" />
+<img src="https://img.shields.io/badge/Multi--Agent%20Systems-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="Multi-Agent Systems" />
+<img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="RAG" />
+<img src="https://img.shields.io/badge/Transformers-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="Transformers" />
+<img src="https://img.shields.io/badge/Fine--tuning-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="Fine-tuning" />
+<img src="https://img.shields.io/badge/LLMOps-0D1117?style=flat-square&labelColor=0D1117&color=8AFFC7" alt="LLMOps" />
+
 </div>
 
 ---
 
-## 👋 About me
+## `$ whoami`
 
-I'm an **Engineering Lead and Solutions Architect with 11+ years in software engineering**. I lead teams, design systems, and build AI applications hands-on.
+```text
+riyas
+```
 
-What drives me is understanding *why* a model answered the way it did. I trace a response back through the prompt, the retrieval step, and the tool calls to see what made it work, or what broke it. That habit carries from Jupyter notebooks into the FastAPI and LangGraph applications I ship.
+```json
+{
+  "name": "Mohammed Riyas",
+  "role": "Engineering Lead & Solutions Architect",
+  "location": "Kerala, India",
+  "experience_years": "11+",
+  "obsessions": ["LLM agents", "multi-agent workflows", "document RAG"],
+  "currently_studying": ["machine learning", "transformers", "small-model fine-tuning"],
+  "habits": [
+    "trace every answer back through prompt, retrieval and tool calls",
+    "turn every new concept into a notebook or a working prototype",
+    "measure before claiming an improvement"
+  ],
+  "status": "experimenting"
+}
+```
 
-```yaml
-name: Mohammed Riyas
-role: Engineering Lead & Solutions Architect
-location: Kerala, India
-experience: 11+ years in software engineering
-building: [LLM agents, multi-agent workflows, document RAG]
-learning: [machine learning, transformers, small-model fine-tuning]
-open_to: [Engineering Manager, AI Engineering Manager, Solutions Architect]
+I lead engineering teams and build AI systems hands-on. I'm fascinated by *why* a model answers the way it does, and I like following a response back through the prompt, retrieval, and tool calls to see what made it work. That curiosity carries from Jupyter notebooks into the FastAPI and LangGraph apps I build.
+
+---
+
+## `$ ./system_status.sh --all`
+
+```text
+┌─────────────────────────────────────────────────────────────────┐
+│  MODULE                    STATUS        NOTES                  │
+├─────────────────────────────────────────────────────────────────┤
+│  engineering_leadership    ● ONLINE      11+ years              │
+│  solution_architecture     ● ONLINE      APIs · RBAC · systems  │
+│  agentic_ai                ● ONLINE      LangGraph · MCP        │
+│  document_rag              ● ONLINE      Chroma · FAISS · pgv   │
+│  llmops_evaluation         ● ONLINE      LangSmith · CI/CD      │
+│  machine_learning          ◐ TRAINING    baselines & ablations  │
+│  deep_learning             ◐ TRAINING    attention · fine-tune  │
+│  curiosity                 ● ∞           no timeout set         │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 💪 Where I'm strongest
+## `$ ls -la ~/experiments`
 
-| | Strength | What it looks like in practice |
+| Experiment | Hypothesis → Build | Stack |
 | --- | --- | --- |
-| 🧭 | **Engineering leadership** | Cross-functional planning, technical reviews, release coordination, and steady delivery with a team. |
-| 🏛️ | **Solution architecture** | API contracts, system integrations, workflow design, and role-based access control. |
-| 🤖 | **Applied agentic AI** | Tool routing, checkpointing, token streaming, retrieval-grounded answers, and human review where decisions need judgment. |
-| 🔍 | **Debugging AI systems** | Locating failures across routing, retrieval, tool execution, and the final answer, using traces instead of guesswork. |
-| ☁️ | **Production operations** | AWS operations, Dockerized services, CI/CD, and uptime that holds under real transaction load. |
-| 🧪 | **Learning by building** | Every new concept (attention, fine-tuning, evaluation) ends up as a notebook or a working project. |
+| [**OmniChat AI**](https://github.com/mhdriyascp/omnichat-ai) | One assistant, many model providers. Streamed replies, Chroma document search, Tavily web search, and SQLite conversation memory. | `ChromaDB` `Tavily` `SQLite` |
+| [**Tripnexus AI**](https://github.com/mhdriyascp/tripnexus-ai) | Agents that research flights and hotels and plan itineraries, with persistent PostgreSQL state. | `LangGraph` `PostgreSQL` |
+| [**Tripnexus AI MCP**](https://github.com/mhdriyascp/tripnexus-ai-mcp) | A FastAPI planner that reaches travel and weather tools through the Model Context Protocol. | `FastAPI` `MCP` |
+| [**Agentic Chatbot**](https://github.com/mhdriyascp/agentic-chatbot) | A Streamlit chatbot with LangGraph state, token streaming, local Ollama inference, and LangSmith tracing. | `Streamlit` `LangGraph` `Ollama` `LangSmith` |
+| [**Multi-Agent Research System**](https://github.com/mhdriyascp/langchain-multi-agent-research-system) | A pipeline that researches sources, drafts a report, and runs a critique pass on itself. | `LangChain` `Tavily` |
+| [**LangGraph Workflow Research**](https://github.com/mhdriyascp/langGraph-workflow-research) | Notebooks exploring conditional routing, parallel model checks, structured output, and human review. | `LangGraph` `Jupyter` |
+| [**AI Digital Twin**](https://github.com/mhdriyascp/ai-digital-twin) | A FastAPI and Next.js app with local document RAG, supporting Ollama and hosted models. | `FastAPI` `Next.js` `RAG` `Ollama` |
 
 ---
 
-## 🏭 Production engineering
-
-At **Softscotch**, I led engineering delivery for a **medical CRM** covering billing, insurance claims, inventory, and logistics.
-
-<div align="center">
-
-| 10,000+ | 99.9% | 11+ |
-| :---: | :---: | :---: |
-| monthly transactions | uptime | years in software |
-
-</div>
-
-<details>
-<summary><strong>How I lead and deliver</strong></summary>
-
-- **Solution architecture** · API contracts, system integrations, workflow design, and role-based access control.
-- **Engineering delivery** · Cross-functional planning, technical reviews, release coordination, and AWS operations.
-- **Applied AI** · Tool routing, checkpointing, token streaming, retrieval-grounded answers, and human review where decisions need judgment.
-
-</details>
-
----
-
-## 🧪 Lab notebook · Original projects
-
-| Project | What I built | Core stack |
-| --- | --- | --- |
-| [**OmniChat AI**](https://github.com/mhdriyascp/omnichat-ai) | A multi-provider assistant with streamed replies, Chroma document search, Tavily web search, and SQLite conversation memory. | ChromaDB · Tavily · SQLite |
-| [**Tripnexus AI**](https://github.com/mhdriyascp/tripnexus-ai) | LangGraph agents for flight and hotel research and itinerary planning, with persistent PostgreSQL state. | LangGraph · PostgreSQL |
-| [**Tripnexus AI MCP**](https://github.com/mhdriyascp/tripnexus-ai-mcp) | A FastAPI planner that connects to travel and weather tools through the Model Context Protocol. | FastAPI · MCP |
-| [**Agentic Chatbot**](https://github.com/mhdriyascp/agentic-chatbot) | A Streamlit chatbot with LangGraph state, token streaming, local Ollama inference, and LangSmith tracing. | Streamlit · LangGraph · Ollama · LangSmith |
-| [**Multi-Agent Research System**](https://github.com/mhdriyascp/langchain-multi-agent-research-system) | A LangChain and Tavily pipeline that researches sources, drafts a report, and runs a critique pass. | LangChain · Tavily |
-| [**LangGraph Workflow Research**](https://github.com/mhdriyascp/langGraph-workflow-research) | Python notebooks exploring conditional routing, parallel model checks, structured output, and human review. | LangGraph · Python notebooks |
-| [**AI Digital Twin**](https://github.com/mhdriyascp/ai-digital-twin) | A FastAPI and Next.js application with local document RAG and support for Ollama and hosted models. | FastAPI · Next.js · RAG · Ollama |
-
----
-
-## 🏗️ System design · Agentic RAG
-
-The pattern behind most of my AI projects: route the request, either retrieve knowledge or call a tool, then produce a grounded answer, with every step traceable.
+## `$ ./agent --trace --verbose`
 
 ```mermaid
-flowchart TD
-    Q[User request] --> R[LangGraph routing]
-    R -->|Knowledge| D[Document retrieval]
-    R -->|Action| T[Tool call via MCP]
-    D --> A[Grounded response]
+flowchart LR
+    Q([User request]) --> R{LangGraph<br/>router}
+    R -->|knowledge| D[(Vector store<br/>retrieval)]
+    R -->|action| T[[MCP tool call]]
+    R -->|needs judgment| H[Human review]
+    D --> A([Grounded response])
     T --> A
-    R -.-> E[LangSmith trace]
-    D -.-> E
-    T -.-> E
+    H --> A
+    R -.-> L>LangSmith trace]
+    D -.-> L
+    T -.-> L
+    A -.-> L
 ```
+
+> When a run goes wrong, I ask one question: **did it fail in routing, retrieval, tool execution, or the final answer?** Traces turn that from a guess into a lookup.
 
 ---
 
-## 🧬 Tech arsenal
+## `$ neofetch --stack`
 
-| Area | Tools |
+| Layer | Tools |
 | --- | --- |
 | **Agents & orchestration** | <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-17614F?style=flat-square"> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-17614F?style=flat-square"> <img alt="MCP" src="https://img.shields.io/badge/MCP-17614F?style=flat-square"> <img alt="Tavily" src="https://img.shields.io/badge/Tavily-17614F?style=flat-square"> |
 | **Document RAG & vector search** | <img alt="LlamaIndex" src="https://img.shields.io/badge/LlamaIndex-226279?style=flat-square"> <img alt="FAISS" src="https://img.shields.io/badge/FAISS-226279?style=flat-square"> <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-226279?style=flat-square"> <img alt="pgvector" src="https://img.shields.io/badge/pgvector-226279?style=flat-square"> |
@@ -116,18 +120,64 @@ flowchart TD
 
 ---
 
-## 🔬 Research interests & learning log
+## `$ tail -f production.log`
 
-| Exploring | Question I'm working through |
-| --- | --- |
-| **Deep learning** | How do attention, context length, and fine-tuning affect model behavior? |
-| **Machine learning** | Can a repeatable baseline reveal whether a change actually improves model quality? |
-| **Retrieval** | Which chunking and embedding choices improve grounded answers on the same document questions? |
-| **Agent evaluation** | Where did the run fail: routing, retrieval, tool execution, or the final answer? |
+A production system I led end to end: a **medical CRM** covering billing, insurance claims, inventory, and logistics.
+
+```text
+ transactions / month   ██████████████████████  10,000+
+ uptime                 ██████████████████████  99.9%
+ years shipping         ██████████████████████  11+
+```
+
+<details>
+<summary><strong>$ man leadership</strong></summary>
+
+<br />
+
+- **Solution architecture** · API contracts, system integrations, workflow design, and role-based access control.
+- **Engineering delivery** · Cross-functional planning, technical reviews, release coordination, and AWS operations.
+- **Applied AI** · Tool routing, checkpointing, token streaming, retrieval-grounded answers, and human review where decisions need judgment.
+
+</details>
 
 ---
 
-## 📊 GitHub activity
+## `$ cat research.log`
+
+```text
+ H1  Deep learning     How do attention, context length, and fine-tuning
+                       affect model behavior?
+ H2  Machine learning  Can a repeatable baseline reveal whether a change
+                       actually improves model quality?
+ H3  Retrieval         Which chunking and embedding choices improve grounded
+                       answers on the same document questions?
+ H4  Agent evaluation  Where did the run fail: routing, retrieval, tool
+                       execution, or the final answer?
+```
+
+<details>
+<summary><strong>$ ./experiment_loop.sh</strong></summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    A[Question] --> B[Baseline]
+    B --> C[Change one thing]
+    C --> D[Evaluate on the same data]
+    D --> E{Better?}
+    E -->|yes| F[Keep + write it up]
+    E -->|no| G[Learn why]
+    F --> A
+    G --> A
+```
+
+</details>
+
+---
+
+## `$ ./telemetry --github`
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mhdriyascp&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8AFFC7&icon_color=066B50&text_color=C9D1D9" alt="GitHub stats" />
@@ -138,15 +188,22 @@ flowchart TD
 
 ---
 
-## 🤝 Let's work together
+## `$ ping riyas`
 
-I'm **open to Engineering Manager, AI Engineering Manager, and Solutions Architect roles**. I'm also happy to talk about:
+```text
+PING riyas.lab (agents · rag · transformers · evaluation)
+64 bytes from riyas: icmp_seq=1 ttl=64 time=0.1 ms
+```
 
-- Designing agentic and RAG systems that stay debuggable in production
-- Taking AI prototypes to reliable, observable services
-- Leading teams that balance delivery speed with architectural quality
+Always up for a conversation about agent design, RAG quality, evaluation, or how transformers really behave.
 
 <div align="center">
-  <p><a href="https://www.linkedin.com/in/mohammed-riyas/"><b>Connect on LinkedIn</b></a> · <a href="https://github.com/mhdriyascp?tab=repositories"><b>Browse my repositories</b></a></p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0D1117,65:12382F,100:066B50&section=footer" alt="" />
+
+<a href="https://www.linkedin.com/in/mohammed-riyas/"><img src="https://img.shields.io/badge/LinkedIn-%2Fmohammed--riyas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/mhdriyascp"><img src="https://img.shields.io/badge/GitHub-%2Fmhdriyascp-0D1117?style=for-the-badge&logo=github&logoColor=8AFFC7" alt="GitHub" /></a>
+
+<sub><code>exit 0</code> &nbsp;·&nbsp; thanks for stopping by the lab</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:020B08,50:0B3D2E,100:066B50&section=footer" alt="" />
+
 </div>
